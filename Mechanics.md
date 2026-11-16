@@ -1,2 +1,2 @@
-## Rapid Neuron Regeneration Sickness
-## Mindwipe & Hollow
+# Rapid Neuron Regeneration Sickness
+# Mindwipe & Hollow
